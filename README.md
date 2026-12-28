@@ -4,6 +4,10 @@ Heavy rain can turn a normal route into a flooded one. Tsira compares the fastes
 
 > Modelled estimate, not validated against flood records. It is not live sensor data or a safety guarantee.
 
+![Tsira comparing the fastest and lower-risk routes from Yaba to Victoria Island](screenshot.png)
+
+*Yaba to Victoria Island: the green route avoids 3.2 km of modelled high-risk road for 1.9 km extra.*
+
 ## Test it in one minute
 
 1. Open the app and tap **Yaba to Victoria Island**.
