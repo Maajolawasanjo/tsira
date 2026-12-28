@@ -1,6 +1,10 @@
 # Tsira: find the lower-risk road in Lagos
 
-Heavy rain can turn a normal route into a flooded one. Tsira compares the fastest route with a lower-flood-risk route, so you can decide before you leave.
+**The rain starts. Your usual road heads past low ground and water. Do you still take it?**
+
+Tsira puts a lower-flood-risk route beside the fastest one, shows what the detour costs, and names the risky stretches, so you can decide before you leave.
+
+### [Try it live: tsira.vercel.app](https://tsira.vercel.app/)
 
 > Modelled estimate, not validated against flood records. It is not live sensor data or a safety guarantee.
 
