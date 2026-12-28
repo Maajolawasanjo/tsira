@@ -71,3 +71,8 @@ Run it in the project folder, then open http://localhost:8000.
 - Drainage, tides and live traffic are not modelled.
 - The forecast is taken at a single point for the whole area.
 - A lower-risk route can still pass through flooded or high-risk roads.
+
+## Author
+
+**Ma'ajo Lawasanjo Nathan**  
+[LinkedIn](https://www.linkedin.com/in/maajo-lawasanjo-nathan/)
