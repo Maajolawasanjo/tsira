@@ -7,7 +7,7 @@ Heavy rain can turn a normal route into a flooded one. Tsira compares the fastes
 ## Test it in one minute
 
 1. Open the app and tap **Yaba to Victoria Island**.
-2. Compare the dashed black route (fastest) with the solid green route (lower-risk).
+2. Compare the dashed orange route (fastest) with the solid green route (lower-risk).
 3. Move the rain slider from 0 to 50 mm/hr.
 4. Switch between **Sedan or danfo** and **SUV**.
 5. Tap **Use live Lagos forecast**.
@@ -48,7 +48,7 @@ Both routes use Dijkstra's algorithm. The fastest route minimises travel time wi
 | Roads, bridges and water | OpenStreetMap, via OSMnx |
 | Elevation | Copernicus 30 m elevation model |
 | Rain forecast | Open-Meteo |
-| Background map | CARTO light tiles |
+| Background map | OpenStreetMap tiles |
 
 The data was prepared in Python on Google Colab and saved as `tsira.json`. The app itself is plain HTML, CSS and JavaScript with Leaflet.
 
